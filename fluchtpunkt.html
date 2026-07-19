@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluchtpunkt — Faheem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0E1A2B; --surface:#16273D; --grid-soft:#1B3350;
+    --ink:#E8EDF2; --muted:#8CA0B3; --accent:#5FD0C8; --accent-2:#E8A33D; --line:#2E4B6E;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    background-image:
+      linear-gradient(var(--grid-soft) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-soft) 1px, transparent 1px);
+    background-size:36px 36px;
+    line-height:1.6;
+  }
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 24px;}
+
+  nav.topnav{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:24px 0; border-bottom:1px solid var(--line);
+    font-family:'IBM Plex Mono', monospace; font-size:13px;
+  }
+  nav.topnav .brand{color:var(--ink); font-weight:500; letter-spacing:0.04em;}
+  nav.topnav .links a{margin-left:22px; color:var(--muted);}
+  nav.topnav .links a:hover{color:var(--accent);}
+  nav.topnav .links a.current{color:var(--accent);}
+
+  header.hero{padding:56px 0 30px;}
+  .sheet-label{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.12em;
+    color:var(--muted); text-transform:uppercase; margin-bottom:20px;
+  }
+  h1{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:clamp(28px, 5vw, 40px);
+    font-weight:700; margin:0 0 12px;
+    letter-spacing:-0.03em;
+  }
+  .lede{color:var(--muted); font-size:17px; max-width:540px; margin:0 0 10px;}
+  .platform-note{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--accent-2);
+  }
+
+  .video-grid{
+    display:grid;
+    gap:20px;
+    padding:30px 0 60px;
+  }
+  .video-card{
+    border:1px solid var(--line);
+    background:var(--surface);
+    padding:20px;
+  }
+  .video-card .ep{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    margin-bottom:10px;
+    display:block;
+  }
+  .video-card h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:17px;
+    margin:0 0 14px;
+  }
+  .embed-frame{
+    position:relative;
+    width:100%;
+    padding-top:56.25%; /* 16:9 aspect ratio */
+    background:var(--bg);
+    border:1px solid var(--line);
+    overflow:hidden;
+  }
+  .embed-frame iframe{
+    position:absolute; top:0; left:0; width:100%; height:100%; border:0;
+  }
+  .embed-frame .placeholder-text{
+    position:absolute; inset:0;
+    display:flex; align-items:center; justify-content:center;
+    color:var(--muted);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    text-align:center;
+    padding:20px;
+  }
+
+  footer{
+    text-align:center; padding:30px 0 60px; color:var(--muted);
+    font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.08em;
+    border-top:1px solid var(--line); margin-top:10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <nav class="topnav">
+    <span class="brand">FAHEEM</span>
+    <span class="links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="fluchtpunkt.html" class="current">Fluchtpunkt</a>
+    </span>
+  </nav>
+
+  <header class="hero">
+    <span class="sheet-label">// video series</span>
+    <h1>Fluchtpunkt</h1>
+    <p class="lede">A running progress log — German prep, FSP study, and everything in between. Recorded regularly, hosted unlisted, linked here as episodes go up.</p>
+    <span class="platform-note">Hosted on GNU/Linux Tube (PeerTube)</span>
+  </header>
+
+  <div class="video-grid">
+
+    <!--
+      HOW TO ADD A NEW EPISODE:
+      1. Upload your video on your PeerTube instance, set visibility to "Unlisted"
+      2. On the video's page, use the Share button → copy the "Embed" iframe code
+      3. Duplicate this whole .video-card block and replace:
+         - the episode number / date in .ep
+         - the title in h2
+         - paste your <iframe> INSIDE .embed-frame, replacing the placeholder-text div
+    -->
+
+    <div class="video-card">
+      <span class="ep">Episode 01 — coming soon</span>
+      <h2>First entry</h2>
+      <div class="embed-frame">
+        <div class="placeholder-text">Waiting on instance approval — first video link goes here.</div>
+        <!-- once ready, replace the div above with something like:
+        <iframe src="https://YOUR-INSTANCE/videos/embed/VIDEO_ID" frameborder="0" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups"></iframe>
+        -->
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    LAST UPDATED JUL 2026
+  </footer>
+
+</div>
+
+</body>
+</html>

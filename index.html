@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faheem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0E1A2B;
+    --surface:#16273D;
+    --grid-soft:#1B3350;
+    --ink:#E8EDF2;
+    --muted:#8CA0B3;
+    --accent:#5FD0C8;
+    --accent-2:#E8A33D;
+    --line:#2E4B6E;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    background-image:
+      linear-gradient(var(--grid-soft) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-soft) 1px, transparent 1px);
+    background-size:36px 36px;
+    line-height:1.6;
+  }
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 24px;}
+
+  nav.topnav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:24px 0;
+    border-bottom:1px solid var(--line);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+  }
+  nav.topnav .brand{color:var(--ink); font-weight:500; letter-spacing:0.04em;}
+  nav.topnav .links a{margin-left:22px; color:var(--muted);}
+  nav.topnav .links a:hover{color:var(--accent);}
+  nav.topnav .links a.current{color:var(--accent);}
+
+  header.hero{padding:70px 0 40px;}
+  .sheet-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.12em;
+    color:var(--muted);
+    text-transform:uppercase;
+    margin-bottom:24px;
+  }
+  h1{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:clamp(28px, 5vw, 40px);
+    font-weight:700;
+    margin:0 0 14px;
+    letter-spacing:-0.03em;
+  }
+  .lede{
+    color:var(--muted);
+    font-size:19px;
+    max-width:none;
+    white-space:nowrap;
+    margin:0 0 30px;
+  }
+
+  .status-line{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--accent-2);
+    margin-bottom:10px;
+  }
+  .status-dot{
+    width:8px; height:8px; border-radius:50%;
+    background:var(--accent-2);
+    display:inline-block;
+  }
+
+  section{padding:12px 0 40px;}
+  .card{
+    border:1px solid var(--line);
+    background:var(--surface);
+    padding:26px 28px;
+    margin-bottom:20px;
+  }
+  .card .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    margin-bottom:10px;
+    display:block;
+  }
+  .card h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:19px;
+    margin:0 0 10px;
+  }
+  .card p{font-size:14.5px; color:var(--ink); margin:0 0 12px;}
+  .card p:last-child{margin-bottom:0;}
+  .card .links a{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    margin-right:20px;
+  }
+
+  footer{
+    text-align:center;
+    padding:40px 0 60px;
+    color:var(--muted);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.08em;
+    border-top:1px solid var(--line);
+    margin-top:20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <nav class="topnav">
+    <span class="brand">FAHEEM</span>
+    <span class="links">
+      <a href="index.html" class="current">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="fluchtpunkt.html">Fluchtpunkt</a>
+    </span>
+  </nav>
+
+  <header class="hero">
+    <h1>Hi, Welcome to Faheem's Professional Yapping website.</h1>
+    <p class="lede">Hey there! This website is kinda new... there isn't much for you to see..</p>
+    <div class="status-line">
+      <span class="status-dot"></span>
+      <span>Status: Mostly in hibernation</span>
+    </div>
+  </header>
+
+  <section>
+    <div class="card">
+      <span class="tag">Chess</span>
+      <h2>Coffee and Chess</h2>
+      <p>I play on both Lichess and Chess.com — mostly bullet on lichess, although I have been trying to play more longer time controls recently...</p>
+      <div class="links">
+        <a href="https://lichess.org/@/Faheem_Fasalurahiman" target="_blank">Lichess ↗</a>
+        <a href="https://www.chess.com/member/faheemchess" target="_blank">Chess.com ↗</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Blog</span>
+      <h2>Occasional writing</h2>
+      <p>Ideas, Yapping, and whatever's on my mind — not on a schedule, just when there's something worth writing down.</p>
+      <div class="links">
+        <a href="blog.html">Read the blog →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Video Series</span>
+      <h2>Fluchtpunkt</h2>
+      <p>A progress log as I work through German and FSP prep — linked here as they go up.</p>
+      <div class="links">
+        <a href="fluchtpunkt.html">Watch the series →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    LAST UPDATED JUL 2026
+  </footer>
+
+</div>
+
+</body>
+</html>
