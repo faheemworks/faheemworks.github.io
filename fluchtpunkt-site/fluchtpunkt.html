@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluchtpunkt — Faheem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fluchtpunkt/style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav">
+    <span class="brand">FAHEEM</span>
+    <span class="links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="fluchtpunkt.html" class="current">Fluchtpunkt</a>
+    </span>
+  </nav>
+
+  <header class="hero">
+    <span class="sheet-label">// video series</span>
+    <h1>Fluchtpunkt</h1>
+    <p class="lede">Fluchtpunkt roughly translates to "Vanishing point" in German. For me, it's a metaphor for working on different things and trying to reach a goal, like trying to reach the vanishing point, eventhough the vanishing point is just imaginary and i'll probably never reach it..(for example, its like the point where two parallel lines appear to meet in a perspective drawing..likewise, i want to try to be perfect, eventhough its impossible to be perfect..)</p>
+    <span class="platform-note">Videos hosted on PeerTube:)</span>
+  </header>
+
+  <main class="playlists">
+    <!-- ADD A VIDEO: copy one <li> line in the right playlist, change the link and title.
+         Then make that page by copying an existing video1.html. -->
+
+    <section class="playlist">
+      <h2><button class="toggle" type="button" aria-expanded="false">
+        <span class="chevron"></span>FSP Prep<span class="count"></span>
+      </button></h2>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="sub">
+    <section class="playlist">
+      <h3><button class="toggle" type="button" aria-expanded="false">
+        <span class="chevron"></span>Physik<span class="count"></span>
+      </button></h3>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="video-list">
+          <li><a href="fluchtpunkt/physik/video1.html">Video 1</a></li>
+        </ul>
+      </div></div></div>
+    </section>
+    <section class="playlist">
+      <h3><button class="toggle" type="button" aria-expanded="false">
+        <span class="chevron"></span>Chemie<span class="count"></span>
+      </button></h3>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="video-list">
+          <li><a href="fluchtpunkt/chemie/video1.html">Video 1</a></li>
+        </ul>
+      </div></div></div>
+    </section>
+        </div>
+      </div></div></div>
+    </section>
+
+    <section class="playlist">
+      <h2><button class="toggle" type="button" aria-expanded="false">
+        <span class="chevron"></span>Chess<span class="count"></span>
+      </button></h2>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="video-list">
+          <li><a href="fluchtpunkt/chess/video1.html">Video 1</a></li>
+        </ul>
+      </div></div></div>
+    </section>
+  </main>
+
+  <footer>LAST UPDATED JUL 2026</footer>
+</div>
+
+<script>
+  document.querySelectorAll('.playlist').forEach(function (list) {
+    var button = list.querySelector('.toggle');
+    var total = list.querySelectorAll('.video-list li').length;
+    list.querySelector('.count').textContent = total + (total === 1 ? ' video' : ' videos');
+    button.addEventListener('click', function () {
+      button.setAttribute('aria-expanded', list.classList.toggle('open'));
+    });
+  });
+</script>
+</body>
+</html>
